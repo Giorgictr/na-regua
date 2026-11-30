@@ -1,75 +1,75 @@
 {
  "ambiente": {
-  "em": "2026-11-23T21:00:50+00:00",
+  "em": "2026-11-30T22:12:23+00:00",
   "linhas": 738,
   "ok": true
  },
  "bcb": {
-  "em": "2026-11-23T21:01:42+00:00",
-  "linhas": 4239,
+  "em": "2026-11-30T22:13:13+00:00",
+  "linhas": 4258,
   "ok": true
  },
  "caged": {
-  "em": "2026-11-23T21:02:14+00:00",
-  "linhas": 2268,
+  "em": "2026-11-30T22:13:38+00:00",
+  "linhas": 2295,
   "ok": true
  },
  "comex": {
-  "em": "2026-11-23T21:07:48+00:00",
+  "em": "2026-11-30T22:14:47+00:00",
   "linhas": 1176,
   "ok": true
  },
  "cultura": {
-  "em": "2026-11-23T21:08:14+00:00",
+  "em": "2026-11-30T22:15:13+00:00",
   "linhas": 364,
   "ok": true
  },
  "datasus": {
-  "em": "2026-11-23T21:08:44+00:00",
+  "em": "2026-11-30T22:15:38+00:00",
   "erro": "RuntimeError: datasus: falhou https://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvuf.def: <urlopen error [Errno 110] Connection timed out>",
   "ok": false,
   "ultima_ok": "2026-10-07T12:07:33+00:00"
  },
  "educacao": {
-  "em": "2026-11-23T21:18:34+00:00",
+  "em": "2026-11-30T22:25:30+00:00",
   "linhas": 1092,
   "ok": true
  },
  "ibge": {
-  "em": "2026-11-23T21:19:54+00:00",
+  "em": "2026-11-30T22:26:29+00:00",
   "linhas": 10612,
   "ok": true
  },
  "ibge_extra": {
-  "em": "2026-11-23T21:20:48+00:00",
+  "em": "2026-11-30T22:26:45+00:00",
   "linhas": 3571,
   "ok": true
  },
  "inep": {
-  "em": "2026-11-23T21:32:22+00:00",
+  "em": "2026-11-30T22:36:49+00:00",
   "linhas": 583,
   "ok": true
  },
  "mds": {
-  "em": "2026-11-23T21:32:39+00:00",
+  "em": "2026-11-30T22:37:04+00:00",
   "erro": "RuntimeError: mds: falhou https://aplicacoes.mds.gov.br/sagi/servicos/misocial/?q=%2A%3A%2A&rows=0&wt=json&fq=anomes_s%3A%5B201201+TO+209912%5D&json.facet=%7Bm%3A%7Btype%3Aterms%2Cfield%3Aanomes_s%2Climit%3A2000%2Csort%3A%22index+asc%22%2Cfacet%3A%7Bfam%3A%22sum%28qtd_familias_beneficiarias_bolsa_familia_i%29%22%2Cvpbf%3A%22sum%28valor_repassado_bolsa_familia_f%29%22%2Cpfam%3A%22sum%28pab_qtd_fam_benef_i%29%22%2Cpval%3A%22sum%28pab_valor_pago_d%29%22%2Cpext%3A%22sum%28pab_extraordinario_valor_pago_d%29%22%2Ccadpob%3A%22sum%28cadun_qtd_familias_cadastradas_pobreza_pbf_i%29%22%2Cu%3A%7Btype%3Aterms%2Cfield%3Asigla_uf%2Climit%3A40%2Cfacet%3A%7Bfam%3A%22sum%28qtd_familias_beneficiarias_bolsa_familia_i%29%22%2Cvpbf%3A%22sum%28valor_repassado_bolsa_familia_f%29%22%2Cpfam%3A%22sum%28pab_qtd_fam_benef_i%29%22%2Cpval%3A%22sum%28pab_valor_pago_d%29%22%2Cpext%3A%22sum%28pab_extraordinario_valor_pago_d%29%22%2Ccadpob%3A%22sum%28cadun_qtd_familias_cadastradas_pobreza_pbf_i%29%22%7D%7D%7D%7D%7D: <urlopen error [Errno 104] Connection reset by peer>",
   "ok": false,
   "ultima_ok": "2026-10-07T16:18:37+00:00"
  },
  "saude": {
-  "em": "2026-11-23T21:34:16+00:00",
+  "em": "2026-11-30T22:38:40+00:00",
   "erro": "RuntimeError: saude: falhou https://tabnet.datasus.gov.br/cgi/deftohtm.exe?cnes/cnv/leiintbr.def: <urlopen error [Errno 110] Connection timed out>",
   "ok": false,
   "ultima_ok": "2026-11-11T03:16:31+00:00"
  },
  "seguranca": {
-  "em": "2026-11-23T21:44:10+00:00",
+  "em": "2026-11-30T22:48:30+00:00",
   "erro": "coleta interrompida (tempo esgotado ou erro fatal)",
   "ok": false,
   "ultima_ok": "2026-11-11T03:54:56+00:00"
  },
  "siconfi": {
-  "em": "2026-11-23T22:24:10+00:00",
+  "em": "2026-11-30T23:28:30+00:00",
   "linhas": 6027,
   "ok": true
  }
