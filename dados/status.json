@@ -1,81 +1,73 @@
 {
  "ambiente": {
-  "em": "2026-12-15T06:23:46+00:00",
+  "em": "2026-12-21T18:45:27+00:00",
   "linhas": 738,
   "ok": true
  },
  "bcb": {
-  "em": "2026-12-15T06:24:35+00:00",
-  "linhas": 4263,
+  "em": "2026-12-21T18:46:19+00:00",
+  "linhas": 4276,
   "ok": true
  },
  "caged": {
-  "em": "2026-12-15T06:25:07+00:00",
-  "erro": "RuntimeError: caged: falhou http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='ADMISNC'): <urlopen error [Errno 110] Connection timed out>",
-  "ok": false,
-  "ultima_ok": "2026-12-07T22:40:35+00:00"
+  "em": "2026-12-21T18:46:46+00:00",
+  "linhas": 2296,
+  "ok": true
  },
  "comex": {
-  "em": "2026-12-15T06:34:57+00:00",
+  "em": "2026-12-21T18:48:01+00:00",
   "linhas": 1176,
   "ok": true
  },
  "cultura": {
-  "em": "2026-12-15T06:35:22+00:00",
-  "erro": "RuntimeError: cultura: falhou https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/201201-202512: HTTP Error 403: Forbidden",
-  "ok": false,
-  "ultima_ok": "2026-12-07T22:42:05+00:00"
+  "em": "2026-12-21T18:48:26+00:00",
+  "linhas": 364,
+  "ok": true
  },
  "datasus": {
-  "em": "2026-12-15T06:36:17+00:00",
-  "erro": "RuntimeError: datasus: falhou https://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvuf.def: <urlopen error [Errno 110] Connection timed out>",
+  "em": "2026-12-21T18:48:53+00:00",
+  "erro": "RuntimeError: datasus: falhou https://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/inf10uf.def: <urlopen error [Errno 110] Connection timed out>",
   "ok": false,
   "ultima_ok": "2026-10-07T12:07:33+00:00"
  },
  "educacao": {
-  "em": "2026-12-15T06:46:08+00:00",
+  "em": "2026-12-21T19:18:25+00:00",
   "linhas": 1092,
   "ok": true
  },
  "ibge": {
-  "em": "2026-12-15T06:49:18+00:00",
-  "erro": "RuntimeError: ibge: falhou https://apisidra.ibge.gov.br/values/t/4099/n1/all/n3/all/v/4099,4103,4118,4119/p/all: HTTP Error 403: Forbidden",
-  "ok": false,
-  "ultima_ok": "2026-12-07T22:53:15+00:00"
+  "em": "2026-12-21T19:19:28+00:00",
+  "linhas": 10668,
+  "ok": true
  },
  "ibge_extra": {
-  "em": "2026-12-15T06:50:09+00:00",
-  "erro": "RuntimeError: ibge: falhou https://apisidra.ibge.gov.br/values/t/7113/n1/all/n3/all/v/10267,10268/p/all/c2/6794/c58/2795: HTTP Error 403: Forbidden",
-  "ok": false,
-  "ultima_ok": "2026-12-07T22:53:27+00:00"
+  "em": "2026-12-21T19:19:40+00:00",
+  "linhas": 3571,
+  "ok": true
  },
  "inep": {
-  "em": "2026-12-15T06:51:01+00:00",
+  "em": "2026-12-21T19:25:49+00:00",
   "linhas": 583,
   "ok": true
  },
  "mds": {
-  "em": "2026-12-15T06:51:19+00:00",
-  "erro": "RuntimeError: mds: falhou https://aplicacoes.mds.gov.br/sagi/servicos/misocial/?q=%2A%3A%2A&rows=0&wt=json&fq=anomes_s%3A%5B201201+TO+209912%5D&json.facet=%7Bm%3A%7Btype%3Aterms%2Cfield%3Aanomes_s%2Climit%3A2000%2Csort%3A%22index+asc%22%2Cfacet%3A%7Bfam%3A%22sum%28qtd_familias_beneficiarias_bolsa_familia_i%29%22%2Cvpbf%3A%22sum%28valor_repassado_bolsa_familia_f%29%22%2Cpfam%3A%22sum%28pab_qtd_fam_benef_i%29%22%2Cpval%3A%22sum%28pab_valor_pago_d%29%22%2Cpext%3A%22sum%28pab_extraordinario_valor_pago_d%29%22%2Ccadpob%3A%22sum%28cadun_qtd_familias_cadastradas_pobreza_pbf_i%29%22%2Cu%3A%7Btype%3Aterms%2Cfield%3Asigla_uf%2Climit%3A40%2Cfacet%3A%7Bfam%3A%22sum%28qtd_familias_beneficiarias_bolsa_familia_i%29%22%2Cvpbf%3A%22sum%28valor_repassado_bolsa_familia_f%29%22%2Cpfam%3A%22sum%28pab_qtd_fam_benef_i%29%22%2Cpval%3A%22sum%28pab_valor_pago_d%29%22%2Cpext%3A%22sum%28pab_extraordinario_valor_pago_d%29%22%2Ccadpob%3A%22sum%28cadun_qtd_familias_cadastradas_pobreza_pbf_i%29%22%7D%7D%7D%7D%7D: <urlopen error [Errno 101] Network is unreachable>",
-  "ok": false,
-  "ultima_ok": "2026-10-07T16:18:37+00:00"
+  "em": "2026-12-21T19:26:06+00:00",
+  "linhas": 14868,
+  "ok": true
  },
  "saude": {
-  "em": "2026-12-15T07:01:09+00:00",
-  "erro": "RuntimeError: saude: falhou https://ftp.ibge.gov.br/Projecao_da_Populacao/Projecao_da_Populacao_2024/projecoes_2024_tab2_grupo_quinquenal.xlsx: <urlopen error [Errno 110] Connection timed out>",
-  "ok": false,
-  "ultima_ok": "2026-11-11T03:16:31+00:00"
+  "em": "2026-12-21T19:26:17+00:00",
+  "linhas": 1176,
+  "ok": true
  },
  "seguranca": {
-  "em": "2026-12-15T07:10:59+00:00",
-  "erro": "coleta interrompida (tempo esgotado ou erro fatal)",
-  "ok": false,
-  "ultima_ok": "2026-11-11T03:54:56+00:00"
+  "em": "2026-12-21T20:47:35+00:00",
+  "linhas": 1730,
+  "ok": true
  },
  "siconfi": {
-  "em": "2026-12-15T07:50:59+00:00",
-  "erro": "RuntimeError: siconfi: falhou https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/all: HTTP Error 403: Forbidden",
-  "ok": false,
-  "ultima_ok": "2026-12-08T00:03:35+00:00"
+  "em": "2026-12-21T21:11:14+00:00",
+  "linhas": 6027,
+  "ok": true
  }
 }
