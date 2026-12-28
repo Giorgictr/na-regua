@@ -1,72 +1,74 @@
 {
  "ambiente": {
-  "em": "2026-12-21T18:45:27+00:00",
+  "em": "2026-12-28T19:56:12+00:00",
   "linhas": 738,
   "ok": true
  },
  "bcb": {
-  "em": "2026-12-21T18:46:19+00:00",
-  "linhas": 4276,
+  "em": "2026-12-28T19:57:27+00:00",
+  "linhas": 4278,
   "ok": true
  },
  "caged": {
-  "em": "2026-12-21T18:46:46+00:00",
+  "em": "2026-12-28T19:58:08+00:00",
   "linhas": 2296,
   "ok": true
  },
  "comex": {
-  "em": "2026-12-21T18:48:01+00:00",
+  "em": "2026-12-28T19:59:30+00:00",
   "linhas": 1176,
   "ok": true
  },
  "cultura": {
-  "em": "2026-12-21T18:48:26+00:00",
+  "em": "2026-12-28T19:59:56+00:00",
   "linhas": 364,
   "ok": true
  },
  "datasus": {
-  "em": "2026-12-21T18:48:53+00:00",
-  "erro": "RuntimeError: datasus: falhou https://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/inf10uf.def: <urlopen error [Errno 110] Connection timed out>",
+  "em": "2026-12-28T20:02:15+00:00",
+  "erro": "RuntimeError: datasus: falhou https://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvuf.def: <urlopen error [Errno 110] Connection timed out>",
   "ok": false,
   "ultima_ok": "2026-10-07T12:07:33+00:00"
  },
  "educacao": {
-  "em": "2026-12-21T19:18:25+00:00",
+  "em": "2026-12-28T20:12:07+00:00",
   "linhas": 1092,
   "ok": true
  },
  "ibge": {
-  "em": "2026-12-21T19:19:28+00:00",
+  "em": "2026-12-28T20:13:28+00:00",
   "linhas": 10668,
   "ok": true
  },
  "ibge_extra": {
-  "em": "2026-12-21T19:19:40+00:00",
+  "em": "2026-12-28T20:13:57+00:00",
   "linhas": 3571,
   "ok": true
  },
  "inep": {
-  "em": "2026-12-21T19:25:49+00:00",
+  "em": "2026-12-28T20:26:20+00:00",
   "linhas": 583,
   "ok": true
  },
  "mds": {
-  "em": "2026-12-21T19:26:06+00:00",
+  "em": "2026-12-28T20:26:38+00:00",
   "linhas": 14868,
   "ok": true
  },
  "saude": {
-  "em": "2026-12-21T19:26:17+00:00",
-  "linhas": 1176,
-  "ok": true
+  "em": "2026-12-28T20:26:51+00:00",
+  "erro": "RuntimeError: saude: falhou https://tabnet.datasus.gov.br/cgi/deftohtm.exe?cnes/cnv/leiintbr.def: <urlopen error [Errno 110] Connection timed out>",
+  "ok": false,
+  "ultima_ok": "2026-12-21T19:26:17+00:00"
  },
  "seguranca": {
-  "em": "2026-12-21T20:47:35+00:00",
-  "linhas": 1730,
-  "ok": true
+  "em": "2026-12-28T20:36:50+00:00",
+  "erro": "coleta interrompida (tempo esgotado ou erro fatal)",
+  "ok": false,
+  "ultima_ok": "2026-12-21T20:47:35+00:00"
  },
  "siconfi": {
-  "em": "2026-12-21T21:11:14+00:00",
+  "em": "2026-12-28T21:16:50+00:00",
   "linhas": 6027,
   "ok": true
  }
